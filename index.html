@@ -1,237 +1,160 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Mundo Afuera | Descubra o mundo</title>
-
-    <meta name="description" content="Explore destinos incríveis, descubra culturas e encontre inspiração para sua próxima viagem.">
-
-    <!-- Conexão com o arquivo CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Fontes do Google -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra destinos pelo mundo, de lugares famosos a joias fora dos roteiros tradicionais.">
+  <meta name="theme-color" content="#075477">
+  <title>Mundo Afuera | Descubra o mundo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 </head>
-
 <body>
-
-    <!-- CABEÇALHO -->
-    <header class="cabecalho">
-
-        <a href="#" class="logo">mundo<span>afuera.</span></a>
-
-        <nav class="menu">
-            <a href="#inicio">Início</a>
-            <a href="#destinos">Destinos</a>
-            <a href="#experiencias">Experiências</a>
-            <a href="#sobre">Sobre nós</a>
-        </nav>
-
-        <a href="#destinos" class="botao-menu">Explorar agora ↗</a>
-
-    </header>
-
-
-    <!-- BANNER PRINCIPAL -->
-    <main>
-
-        <section class="hero" id="inicio">
-
-            <div class="hero-conteudo">
-
-                <span class="etiqueta">DESCUBRA O EXTRAORDINÁRIO</span>
-
-                <h1>O mundo é seu<br>para <em>explorar.</em></h1>
-
-                <p>
-                    Encontre lugares incríveis, conheça novas culturas
-                    e descubra experiências que vão muito além do comum.
-                </p>
-
-                <a href="#destinos" class="botao-principal">
-                    Comece a explorar <span>↗</span>
-                </a>
-
-            </div>
-
-            <div class="hero-indicador">
-                EXPLORE SEM LIMITES · 01 / 05
-            </div>
-
-        </section>
-
-
-        <!-- DESTINOS POPULARES -->
-        <section class="secao-destinos" id="destinos">
-
-            <div class="titulo-secao">
-
-                <div>
-                    <span class="subtitulo">LUGARES PARA SE APAIXONAR</span>
-                    <h2>Destinos que inspiram.</h2>
-                </div>
-
-                <a href="#destinos" class="link-secao">Ver todos os destinos ↗</a>
-
-            </div>
-
-            <!-- CAMPO DE PESQUISA -->
-            <div class="pesquisa">
-                <span>⌕</span>
-                <input
-                    type="text"
-                    id="pesquisaDestino"
-                    placeholder="Qual lugar você gostaria de conhecer?"
-                >
-            </div>
-
-            <!-- FILTROS -->
-            <div class="filtros">
-
-                <button class="filtro ativo" data-categoria="todos">Todos</button>
-                <button class="filtro" data-categoria="Europa">Europa</button>
-                <button class="filtro" data-categoria="Ásia">Ásia</button>
-                <button class="filtro" data-categoria="América">América</button>
-                <button class="filtro" data-categoria="África">África</button>
-
-            </div>
-
-            <!-- CARDS DOS DESTINOS -->
-            <div class="grade-destinos" id="gradeDestinos">
-
-                <article class="card-destino" data-categoria="Europa">
-
-                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Paisagem colorida da região de Cinque Terre, Itália">
-
-                    <div class="card-info">
-                        <span>EUROPA · ITÁLIA</span>
-                        <h3>Cinque Terre</h3>
-                        <p>Vilarejos coloridos e paisagens mediterrâneas.</p>
-                    </div>
-
-                </article>
-
-
-                <article class="card-destino" data-categoria="Ásia">
-
-                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900" alt="Templo e paisagem tropical em Bali">
-
-                    <div class="card-info">
-                        <span>ÁSIA · INDONÉSIA</span>
-                        <h3>Bali</h3>
-                        <p>Natureza exuberante e cultura fascinante.</p>
-                    </div>
-
-                </article>
-
-
-                <article class="card-destino" data-categoria="Europa">
-
-                    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Casas brancas e mar azul em Santorini">
-
-                    <div class="card-info">
-                        <span>EUROPA · GRÉCIA</span>
-                        <h3>Santorini</h3>
-                        <p>Mar azul, arquitetura e pores do sol inesquecíveis.</p>
-                    </div>
-
-                </article>
-
-
-                <article class="card-destino" data-categoria="América">
-
-                    <img src="https://images.unsplash.com/photo-1512813195386-6cf811ad3542?w=900" alt="Paisagem urbana de Nova York">
-
-                    <div class="card-info">
-                        <span>AMÉRICA · ESTADOS UNIDOS</span>
-                        <h3>Nova York</h3>
-                        <p>Uma cidade vibrante, cheia de cultura e movimento.</p>
-                    </div>
-
-                </article>
-
-            </div>
-
-            <p id="mensagemVazia" class="mensagem-vazia" hidden>
-                Nenhum destino encontrado. Tente outra pesquisa.
-            </p>
-
-        </section>
-
-
-        <!-- EXPERIÊNCIAS -->
-        <section class="secao-experiencias" id="experiencias">
-
-            <div class="titulo-secao">
-                <div>
-                    <span class="subtitulo">VIAJE DO SEU JEITO</span>
-                    <h2>Que experiência você procura?</h2>
-                </div>
-            </div>
-
-            <div class="grade-experiencias">
-
-                <a href="#destinos" class="experiencia praia">
-                    <span>01</span>
-                    <h3>Praias paradisíacas</h3>
-                </a>
-
-                <a href="#destinos" class="experiencia aventura">
-                    <span>02</span>
-                    <h3>Aventura e natureza</h3>
-                </a>
-
-                <a href="#destinos" class="experiencia cultura">
-                    <span>03</span>
-                    <h3>Cultura e história</h3>
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- SOBRE -->
-        <section class="sobre" id="sobre">
-
-            <span class="subtitulo">SOBRE O MUNDO AFUERA</span>
-
-            <h2>Existem lugares que mudam a maneira como enxergamos o mundo.</h2>
-
-            <p>
-                O Mundo Afuera nasceu para inspirar pessoas a conhecer
-                novos destinos, explorar diferentes culturas e descobrir
-                que sempre existe algo novo esperando por nós.
-            </p>
-
-        </section>
-
-    </main>
-
-
-    <!-- RODAPÉ -->
-    <footer class="rodape">
-
-        <a href="#inicio" class="logo">mundo<span>afuera.</span></a>
-
-        <p>O mundo está esperando por você.</p>
-
-        <span>© 2026 Mundo Afuera. Todos os direitos reservados.</span>
-
-    </footer>
-
-
-    <!-- Conexão com JavaScript -->
-    <script src="script.js"></script>
-
+  <header class="site-header">
+    <a class="logo" href="#inicio" aria-label="Mundo Afuera - início">mundo<span>afuera.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Início</a>
+      <a href="#destinos">Destinos</a>
+      <a href="#descobertas">Fora do óbvio</a>
+      <a href="#experiencias">Experiências</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <a class="header-cta" href="#destinos">Explorar agora <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow light">DESCUBRA O EXTRAORDINÁRIO</span>
+        <h1>O mundo é seu<br>para <em>explorar.</em></h1>
+        <p>Encontre lugares incríveis, conheça novas culturas e descubra experiências que vão muito além do comum.</p>
+        <a class="button button-coral" href="#destinos">Encontre seu próximo destino <span>↗</span></a>
+      </div>
+      <div class="hero-note">EXPLORE SEM LIMITES <span>•</span> VIAJE COM CURIOSIDADE</div>
+      <a class="scroll-cue" href="#destinos" aria-label="Rolar para destinos">↓</a>
+    </section>
+
+    <section class="intro-strip">
+      <span>MAIS DO QUE UMA VIAGEM</span>
+      <p>Um mundo inteiro de possibilidades espera por você.</p>
+    </section>
+
+    <section class="section destinations-section" id="destinos">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">LUGARES PARA SE APAIXONAR</span>
+          <h2>Para onde vamos?</h2>
+          <p class="section-lead">Explore destinos conhecidos e descubra lugares que talvez ainda não estejam no seu radar.</p>
+        </div>
+        <button class="text-button" id="clearFilters" type="button">Limpar filtros ↺</button>
+      </div>
+
+      <div class="search-panel">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Busque por cidade, país ou experiência..." autocomplete="off">
+          <button id="clearSearch" type="button" aria-label="Limpar pesquisa">×</button>
+        </label>
+        <div class="filter-group">
+          <label for="continentFilter">Continente</label>
+          <select id="continentFilter">
+            <option value="todos">Todos</option>
+            <option value="Europa">Europa</option>
+            <option value="Ásia">Ásia</option>
+            <option value="África">África</option>
+            <option value="América">Américas</option>
+            <option value="Oceania">Oceania</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="typeFilter">Estilo de viagem</label>
+          <select id="typeFilter">
+            <option value="todos">Todos os estilos</option>
+            <option value="Praia">Praia</option>
+            <option value="Natureza">Natureza</option>
+            <option value="Cultura">Cultura</option>
+            <option value="Cidade">Cidade</option>
+            <option value="Aventura">Aventura</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="quick-filters" role="group" aria-label="Popularidade dos destinos">
+        <button class="chip active" data-popularity="todos" type="button">Todos os destinos</button>
+        <button class="chip" data-popularity="Popular" type="button">Clássicos</button>
+        <button class="chip" data-popularity="Pouco explorado" type="button">Fora do óbvio ✦</button>
+        <button class="chip" data-popularity="Favoritos" type="button">♡ Meus favoritos</button>
+      </div>
+
+      <div class="results-line"><span id="resultsCount">0 destinos</span><span>Escolha um lugar e comece a sonhar.</span></div>
+      <div class="destination-grid" id="destinationGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span>🌊</span>
+        <h3>Não encontramos esse destino.</h3>
+        <p>Tente mudar a pesquisa ou os filtros.</p>
+        <button class="button button-blue" id="resetEmpty" type="button">Ver todos os destinos</button>
+      </div>
+    </section>
+
+    <section class="discovery-section" id="descobertas">
+      <div class="discovery-image"></div>
+      <div class="discovery-copy">
+        <span class="eyebrow light">MUNDO AFUERA EXCLUSIVO</span>
+        <h2>O mundo vai muito além do óbvio.</h2>
+        <p>Pequenas cidades, ilhas tranquilas e paisagens surpreendentes. Descubra lugares menos explorados pelo turismo internacional — sempre com respeito às comunidades e culturas locais.</p>
+        <button class="button button-white" id="surpriseButton" type="button">Surpreenda-me <span>✦</span></button>
+        <p class="surprise-result" id="surpriseResult" aria-live="polite">Deixe o acaso escolher sua próxima descoberta.</p>
+      </div>
+    </section>
+
+    <section class="section experiences-section" id="experiencias">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">VIAJE DO SEU JEITO</span>
+          <h2>Que experiência você procura?</h2>
+          <p class="section-lead">Às vezes, a melhor viagem começa pelo tipo de experiência que você deseja viver.</p>
+        </div>
+      </div>
+      <div class="experience-grid">
+        <button class="experience-card sea-card" data-experience="Praia" type="button"><span>01 / ÁGUA E SOL</span><strong>Praias e ilhas</strong><b>Explorar destinos ↗</b></button>
+        <button class="experience-card nature-card" data-experience="Natureza" type="button"><span>02 / AO AR LIVRE</span><strong>Natureza e aventura</strong><b>Explorar destinos ↗</b></button>
+        <button class="experience-card culture-card" data-experience="Cultura" type="button"><span>03 / NOVOS OLHARES</span><strong>Cultura e história</strong><b>Explorar destinos ↗</b></button>
+      </div>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <span class="eyebrow">SOBRE O MUNDO AFUERA</span>
+      <h2>Existem lugares que mudam a maneira como enxergamos o mundo.</h2>
+      <p>O Mundo Afuera nasceu para inspirar pessoas a conhecer novos destinos, explorar diferentes culturas e descobrir que sempre existe algo novo esperando por nós.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo footer-logo" href="#inicio">mundo<span>afuera.</span></a>
+    <p>O mundo está esperando por você.</p>
+    <div class="footer-links"><a href="#destinos">Destinos</a><a href="#descobertas">Fora do óbvio</a><a href="#sobre">Sobre</a></div>
+    <small>© 2026 Mundo Afuera. Projeto desenvolvido para fins educacionais.</small>
+  </footer>
+
+  <div class="modal-backdrop" id="destinationModal" hidden>
+    <section class="destination-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Fechar">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-content">
+        <span class="eyebrow" id="modalLocation"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div class="modal-facts" id="modalFacts"></div>
+        <button class="button button-blue" id="modalFavorite" type="button">♡ Salvar nos favoritos</button>
+        <p class="modal-note">As informações são inspiracionais. Consulte fontes locais e atualizadas antes de viajar.</p>
+      </div>
+    </section>
+  </div>
 </body>
-
 </html>
