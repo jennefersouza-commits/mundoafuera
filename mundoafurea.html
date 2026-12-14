@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mundo Afuera | Descubra o mundo</title>
+
+    <meta name="description" content="Explore destinos incríveis, descubra culturas e encontre inspiração para sua próxima viagem.">
+
+    <!-- Conexão com o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <a href="#" class="logo">mundo<span>afuera.</span></a>
+
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#destinos">Destinos</a>
+            <a href="#experiencias">Experiências</a>
+            <a href="#sobre">Sobre nós</a>
+        </nav>
+
+        <a href="#destinos" class="botao-menu">Explorar agora ↗</a>
+
+    </header>
+
+
+    <!-- BANNER PRINCIPAL -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-conteudo">
+
+                <span class="etiqueta">DESCUBRA O EXTRAORDINÁRIO</span>
+
+                <h1>O mundo é seu<br>para <em>explorar.</em></h1>
+
+                <p>
+                    Encontre lugares incríveis, conheça novas culturas
+                    e descubra experiências que vão muito além do comum.
+                </p>
+
+                <a href="#destinos" class="botao-principal">
+                    Comece a explorar <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-indicador">
+                EXPLORE SEM LIMITES · 01 / 05
+            </div>
+
+        </section>
+
+
+        <!-- DESTINOS POPULARES -->
+        <section class="secao-destinos" id="destinos">
+
+            <div class="titulo-secao">
+
+                <div>
+                    <span class="subtitulo">LUGARES PARA SE APAIXONAR</span>
+                    <h2>Destinos que inspiram.</h2>
+                </div>
+
+                <a href="#destinos" class="link-secao">Ver todos os destinos ↗</a>
+
+            </div>
+
+            <!-- CAMPO DE PESQUISA -->
+            <div class="pesquisa">
+                <span>⌕</span>
+                <input
+                    type="text"
+                    id="pesquisaDestino"
+                    placeholder="Qual lugar você gostaria de conhecer?"
+                >
+            </div>
+
+            <!-- FILTROS -->
+            <div class="filtros">
+
+                <button class="filtro ativo" data-categoria="todos">Todos</button>
+                <button class="filtro" data-categoria="Europa">Europa</button>
+                <button class="filtro" data-categoria="Ásia">Ásia</button>
+                <button class="filtro" data-categoria="América">América</button>
+                <button class="filtro" data-categoria="África">África</button>
+
+            </div>
+
+            <!-- CARDS DOS DESTINOS -->
+            <div class="grade-destinos" id="gradeDestinos">
+
+                <article class="card-destino" data-categoria="Europa">
+
+                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Paisagem colorida da região de Cinque Terre, Itália">
+
+                    <div class="card-info">
+                        <span>EUROPA · ITÁLIA</span>
+                        <h3>Cinque Terre</h3>
+                        <p>Vilarejos coloridos e paisagens mediterrâneas.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="card-destino" data-categoria="Ásia">
+
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900" alt="Templo e paisagem tropical em Bali">
+
+                    <div class="card-info">
+                        <span>ÁSIA · INDONÉSIA</span>
+                        <h3>Bali</h3>
+                        <p>Natureza exuberante e cultura fascinante.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="card-destino" data-categoria="Europa">
+
+                    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Casas brancas e mar azul em Santorini">
+
+                    <div class="card-info">
+                        <span>EUROPA · GRÉCIA</span>
+                        <h3>Santorini</h3>
+                        <p>Mar azul, arquitetura e pores do sol inesquecíveis.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="card-destino" data-categoria="América">
+
+                    <img src="https://images.unsplash.com/photo-1512813195386-6cf811ad3542?w=900" alt="Paisagem urbana de Nova York">
+
+                    <div class="card-info">
+                        <span>AMÉRICA · ESTADOS UNIDOS</span>
+                        <h3>Nova York</h3>
+                        <p>Uma cidade vibrante, cheia de cultura e movimento.</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="mensagemVazia" class="mensagem-vazia" hidden>
+                Nenhum destino encontrado. Tente outra pesquisa.
+            </p>
+
+        </section>
+
+
+        <!-- EXPERIÊNCIAS -->
+        <section class="secao-experiencias" id="experiencias">
+
+            <div class="titulo-secao">
+                <div>
+                    <span class="subtitulo">VIAJE DO SEU JEITO</span>
+                    <h2>Que experiência você procura?</h2>
+                </div>
+            </div>
+
+            <div class="grade-experiencias">
+
+                <a href="#destinos" class="experiencia praia">
+                    <span>01</span>
+                    <h3>Praias paradisíacas</h3>
+                </a>
+
+                <a href="#destinos" class="experiencia aventura">
+                    <span>02</span>
+                    <h3>Aventura e natureza</h3>
+                </a>
+
+                <a href="#destinos" class="experiencia cultura">
+                    <span>03</span>
+                    <h3>Cultura e história</h3>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="sobre" id="sobre">
+
+            <span class="subtitulo">SOBRE O MUNDO AFUERA</span>
+
+            <h2>Existem lugares que mudam a maneira como enxergamos o mundo.</h2>
+
+            <p>
+                O Mundo Afuera nasceu para inspirar pessoas a conhecer
+                novos destinos, explorar diferentes culturas e descobrir
+                que sempre existe algo novo esperando por nós.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <a href="#inicio" class="logo">mundo<span>afuera.</span></a>
+
+        <p>O mundo está esperando por você.</p>
+
+        <span>© 2026 Mundo Afuera. Todos os direitos reservados.</span>
+
+    </footer>
+
+
+    <!-- Conexão com JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
